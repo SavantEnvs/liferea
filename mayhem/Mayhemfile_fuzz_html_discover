@@ -1,0 +1,11 @@
+project: savantenvs/liferea
+target: fuzz_html_discover
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_html_discover
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_html_discover/testsuite
