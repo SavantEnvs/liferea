@@ -1,0 +1,1 @@
+{"downloaded":true,"mime":"video/mp4","size":123456,"width":640,"height":480,"url":"https://example.com/v id.mp4"}

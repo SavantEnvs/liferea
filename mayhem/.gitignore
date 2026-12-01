@@ -1,0 +1,4 @@
+# mayhem/build.sh outputs (object trees, harness binaries, compiled schemas)
+build-fuzz/
+build-test/
+out/

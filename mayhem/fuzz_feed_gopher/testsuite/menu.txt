@@ -1,0 +1,5 @@
+iWelcome		error.host	1
+0About	/about.txt	localhost	70
+1Sub	/sub	localhost	70
+hWeb	URL:http://localhost/	localhost	70
+.
