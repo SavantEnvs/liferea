@@ -1,3 +1,5 @@
+# Important: the repo has been moved from github to codeberg on 26.11.2026! Please download and contribute at https://codeberg.org/lwindolf/liferea now!
+
 ![screenshot](https://lzone.de/liferea/screenshots/screenshot2.png)
 
 Liferea is a desktop feed reader/news aggregator that brings together all of the content from your favorite subscriptions into a simple interface that makes it easy to organize and browse feeds. Its GUI is similar to a desktop mail/news client, with an embedded web browser.
